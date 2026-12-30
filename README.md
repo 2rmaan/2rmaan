@@ -72,8 +72,8 @@ I'm a Senior Business Analyst at **Exadel**, working with a Big Four client to m
 
 <table>
   <tr>
-    <td align="center" width="230"><img src="aws-ai-business-strategist.png" height="90"><br><b>AWS Certified AI<br>Business Strategist</b><br><sub>AWS · 2026</sub></td>
-    <td align="center" width="230"><img src="aws-ai-business-strategist-early-adopter.png" height="90"><br><b>AI Business Strategist<br>Early Adopter</b><br><sub>AWS · 2026</sub></td>
+    <td align="center" width="230"><img src="aws-certified-ai-business-strategist.png" height="90"><br><b>AWS Certified AI<br>Business Strategist</b><br><sub>AWS · 2026</sub></td>
+    <td align="center" width="230"><img src="aws-certified-ai-business-strategist-early-adopter.png" height="90"><br><b>AI Business Strategist<br>Early Adopter</b><br><sub>AWS · 2026</sub></td>
   </tr>
   <tr>
     <td align="center" width="230"><img src="https://api.accredible.com/v1/credentials/bvre27cz/artifact/badge" height="90"><br><b>ChatGPT Deployment<br>Practitioner</b><br><sub>OpenAI · 2026</sub></td>
